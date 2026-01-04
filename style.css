@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Poppins", sans-serif;
+}
+
+.navbar .container img {
+    width: 70px;
+    height: 70px;
+}
+
+.hero-section .container {
+    align-content: center;
+}
+
+.hero-section{
+   border-radius: 20px;
+    height: 80vh;
+   align-content: center;
+}
+
+.home-banner{
+border-radius: 20px;
+    height: 250px;
+    width: 100%;
+    background-color: rgba(77, 179, 82, 0.397);
+
+}
+
+.hero-section .home-banner h3 {
+    font-weight: 700;
+    font-size: 35px;
+}
+
+.ytbe .container .youtube iframe {
+
+    width: 100%;
+  
+
+}
+
+/* carousel design */
+
+.liberation-carousel-section {
+    background-color: #ffffff;
+}
+
+.carousel-box {
+    background-color: #bfe8bf; /* light green */
+    border-radius: 20px;
+    padding: 60px 40px;
+    min-height: 280px;
+}
+
+.carousel-box h2 {
+    color: #e63946; /* red title */
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.carousel-box p {
+    color: #000;
+    max-width: 700px;
+    margin: 0 auto 20px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+}
+
+
+
+.photographs-section {
+    background-color: #f8f9fa;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.photo-img {
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.footer-section {
+    background-color: #198754; /* Bootstrap green */
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+.footer-text {
+    color: #ffffff;
+    font-size: 16px;
+    margin: 0;
+}
+
+
+                        /* document page */
+
+ .document-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    height: 100%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.document-card:hover {
+    transform: translateY(-5px);
+}
+
+.doc-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.document-card h5 {
+    color: #198754;
+    font-weight: 600;
+    padding: 15px 15px 5px;
+}
+
+.document-card p,
+.document-card ul {
+    padding: 0 15px;
+}
+
+
+
+
+
+/* photograph section */
+
+
+.img-zoom {
+  overflow: hidden;
+}
+
+.img-zoom img {
+  transition: transform 0.4s ease;
+}
+
+.img-zoom img:hover {
+  transform: scale(1.15);
+}
